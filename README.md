@@ -11,6 +11,7 @@
 + Domain - Finance
 
 > **Career**
++ `2026.08` 🔷 삼성증권 디지털Mass고객팀 디지털/AI Intern
 + `2025.06 ~ 2026.02` 토스뱅크 PF ML Service팀 ML Data Assistant
 + `2024.09 ~ 2024.12` 한국리서치 이노베이션사업본부 Data Analyst Intern
 + `2024.10` 삼성전자 CX·MDE센터 파견 Data Research Intern
