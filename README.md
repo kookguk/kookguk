@@ -13,8 +13,8 @@
 > **Career**
 + `2026.08` 🔷 삼성증권 디지털Mass고객팀 Digital/AI Intern
 + `2025.06 ~ 2026.02` 토스뱅크 PF ML Service팀 ML Data Assistant
-+ `2024.09 ~ 2024.12` 한국리서치 이노베이션사업본부 UX Research & Data Analyst Intern
-+ `2024.10` 삼성전자 CX·MDE센터 파견 UX Research & Data Analyst Intern
++ `2024.09 ~ 2024.12` 한국리서치 이노베이션사업본부 UX Researcher & Data Analyst Intern
++ `2024.10` 삼성전자 CX·MDE센터 파견 UX Researcher & Data Analyst Intern
 
 > **Experience**  
 + `2026.05 ~ 2026.09` 🔷 삼성증권 Young Creator(대학생 멤버십) 15th Digital/AI
