@@ -3,36 +3,36 @@
 ## **About Me**
 
 > **Major**  
-+ `2020.03 ~ 2027.02` 중앙대학교 - 경영학부
++ `2020.03 ~ 2027.02` Chung-ang University - Business Administration
 + `2025.01 ~ 2025.05` California State University, Fullerton - Business Administration, Computer Science / Exchange student
 
 > **Interest**  
-+ Field - Data Science
++ Field - Digital, Data Science, AI
 + Domain - Finance
 
 > **Career**
-+ `2026.08` 🔷 삼성증권 디지털Mass고객팀 디지털/AI Intern
++ `2026.08` 🔷 삼성증권 디지털Mass고객팀 Digital/AI Intern
 + `2025.06 ~ 2026.02` 토스뱅크 PF ML Service팀 ML Data Assistant
-+ `2024.09 ~ 2024.12` 한국리서치 이노베이션사업본부 Data Analyst Intern
-+ `2024.10` 삼성전자 CX·MDE센터 파견 Data Research Intern
++ `2024.09 ~ 2024.12` 한국리서치 이노베이션사업본부 UX Research & Data Analyst Intern
++ `2024.10` 삼성전자 CX·MDE센터 파견 UX Research & Data Analyst Intern
 
 > **Experience**  
-+ `2026.05 ~ 2026.09` 🔷 삼성증권 Young Creator(대학생 멤버십) 15기 디지털/AI
-+ `2025.07 ~ 2026.07` 🔍 FIND-A(금융데이터분석 학회) 11기
-+ `2024.01 ~ 2025.01` 🐘 BOAZ(빅데이터 연합 동아리) 22기 데이터 시각화
-+ `2023.03 ~ 2024.08` 🐻 BDA(빅데이터 학회) 6-8기 데이터 분석
-+ `2023.09 ~ 2023.10` 📈 TWBX Tableau 커뮤니티 5기         
-+ `2023.03 ~ 2023.12` 📱 KUSITMS(한국대학생IT경영학회) 27-28기 기획팀, 경영총괄팀
++ `2026.05 ~ 2026.09` 🔷 삼성증권 Young Creator(대학생 멤버십) 15th Digital/AI
++ `2025.07 ~ 2026.07` 🔍 FIND-A(금융데이터분석 학회) 11th
++ `2024.01 ~ 2025.01` 🐘 BOAZ(빅데이터 연합 동아리) 22th 데이터 시각화팀
++ `2023.03 ~ 2024.08` 🐻 BDA(빅데이터 학회) 6-8th
++ `2023.09 ~ 2023.10` 📈 TWBX Tableau Community 5th         
++ `2023.03 ~ 2023.12` 📱 KUSITMS(한국대학생IT경영학회) 27-28th 기획팀, 경영총괄팀
 + `2021.01 ~ 2021.07` 📚 SSC(SEN Student Club) HRD Manager
 + `2020.03 ~ 2021.07` 🏢 SEN(사회적 기업 동아리) 회장
 
 > **Prize**
 + 🏆 2025년 유안타증권 캠퍼스 Yipp계좌 아이디어 공모전 **대상**
 + 🏆 2024년 금산군 데이터 기반 행정 시각화 아이디어 공모전 **최우수상**
-+ 🏆 2023년 한국대학생IT경영학회 기업 프로젝트 w 동아ST **대상**
-+ 🏆 2023년 한국대학생IT경영학회 기업 프로젝트 w 엘리스 **대상**
-+ 🏆 2023년 한국대학생IT경영학회 해커톤 **장려상**
-+ 🏆 2021년 SSC 써머 쎈피티션 **우수상**
++ 🏆 2023년 KUSITMS(한국대학생IT경영학회) 기업 프로젝트 w 동아ST **대상**
++ 🏆 2023년 KUSITMS(한국대학생IT경영학회) 기업 프로젝트 w 엘리스 **대상**
++ 🏆 2023년 KUSITMS(한국대학생IT경영학회) 해커톤 **장려상**
++ 🏆 2021년 SSC(SEN Student Club) 써머 쎈피티션 **우수상**
 + 🏆 2020년 중앙대학교 경영학부 공모전 **동상**
 
 > **Certificate**  
