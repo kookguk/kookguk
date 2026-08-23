@@ -7,7 +7,7 @@
 + `2025.01 ~ 2025.05` California State University, Fullerton - Business Administration, Computer Science / Exchange student
 
 > **Interest**  
-+ Field - Digital, Data Science, AI
++ Field - Data Science, Digital, AI
 + Domain - Finance
 
 > **Career**
