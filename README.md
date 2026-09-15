@@ -11,7 +11,7 @@
 + Domain - Finance
 
 > **Career**
-+ `2026.08` 삼성증권 디지털Mass고객팀 Digital/AI Intern
++ `2026.08` 삼성증권 디지털Mass고객팀 Digital/AI 실습생
 + `2025.06 ~ 2026.02` 토스뱅크 PF ML Service팀 ML Data Assistant
 + `2024.09 ~ 2024.12` 한국리서치 이노베이션사업본부 UX Researcher & Data Analyst Intern
 + `2024.10` 삼성전자 CX·MDE센터 파견 UX Researcher & Data Analyst Intern
@@ -29,11 +29,11 @@
 > **Prize**
 + 🏆 2025년 유안타증권 캠퍼스 Yipp계좌 아이디어 공모전 **대상**
 + 🏆 2024년 금산군 데이터 기반 행정 시각화 아이디어 공모전 **최우수상**
-+ 🏆 2023년 KUSITMS(한국대학생IT경영학회) 기업 프로젝트 w 동아ST **대상**
++ 🏆 2023년 KUSITMS(한국대학생IT경영학회) 기업 프로젝트 w 동아ST **최우수상**
 + 🏆 2023년 KUSITMS(한국대학생IT경영학회) 기업 프로젝트 w 엘리스 **대상**
 + 🏆 2023년 KUSITMS(한국대학생IT경영학회) 해커톤 **장려상**
-+ 🏆 2021년 SSC(SEN Student Club) 써머 쎈피티션 **우수상**
-+ 🏆 2020년 중앙대학교 경영학부 공모전 **동상**
++ 🏆 2021년 SSC(SEN Student Club) 써머 쎈피티션 **우수지부선정**
++ 🏆 2020년 중앙대학교 경영학부 공모전 **3등**
 
 > **Certificate**  
 + ADsP(데이터분석 준전문가)  
